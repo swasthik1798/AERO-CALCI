@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Stall Speed Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>✈ Stall Speed Calculator</h1>
+
+<label>Aircraft Weight (N)</label>
+<input type="number" id="stallWeight" value="98100">
+
+<label>Air Density (kg/m³)</label>
+<input type="number" id="stallRho" value="1.225">
+
+<label>Wing Area (m²)</label>
+<input type="number" id="stallArea" value="20">
+
+<label>Maximum Lift Coefficient (CLmax)</label>
+<input type="number" id="stallCL" value="1.8">
+
+<button onclick="calcStall()">
+Calculate Stall Speed
+</button>
+
+<div id="stallResult"></div>
+
+<br><br>
+
+<a href="dashboard.html">
+⬅ Back to Dashboard
+</a>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

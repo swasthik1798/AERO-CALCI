@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drag Force Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✈ Drag Force Calculator</h1>
+
+    <label>Air Density (ρ)</label>
+    <input type="number" id="dragRho" value="1.225">
+
+    <label>Velocity (m/s)</label>
+    <input type="number" id="dragVelocity" value="60">
+
+    <label>Reference Area (m²)</label>
+    <input type="number" id="dragArea" value="20">
+
+    <label>Drag Coefficient (CD)</label>
+    <input type="number" id="dragCd" value="0.03">
+
+    <button onclick="calcDrag()">Calculate Drag</button>
+
+    <div id="dragResult"></div>
+
+    <br><br>
+
+    <a href="dashboard.html">⬅ Back to Dashboard</a>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

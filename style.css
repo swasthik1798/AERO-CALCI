@@ -1,0 +1,257 @@
+body{
+background:#071018;
+color:white;
+font-family:Arial;
+}
+
+.container{
+width:80%;
+max-width:600px;
+margin:auto;
+padding:30px;
+}
+
+h1{
+color:#00c8ff;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#00c8ff;
+color:black;
+padding:10px 20px;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+opacity:0.8;
+}
+
+#liftResult{
+margin-top:20px;
+font-size:22px;
+color:#00ff9d;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #173a57;
+background:#0d1723;
+color:white;
+}
+
+button{
+padding:10px 18px;
+background:#00c8ff;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+#simResult{
+margin-top:15px;
+padding:15px;
+border:1px solid #173a57;
+border-radius:10px;
+background:#0d1723;
+}
+
+.light-mode{
+
+background:#f4f4f4;
+color:#111;
+
+}
+
+.light-mode .module{
+
+background:white;
+color:black;
+
+}
+
+#settingsOutput{
+
+margin-top:15px;
+padding:10px;
+border:1px solid #173a57;
+border-radius:10px;
+
+}
+
+#voiceOutput{
+margin-top:15px;
+padding:15px;
+border:1px solid #173a57;
+border-radius:10px;
+background:#0d1723;
+}
+
+canvas{
+background:white;
+padding:12px;
+border-radius:12px;
+margin-top:15px;
+margin-bottom:15px;
+width:100%;
+max-width:100%;
+}
+
+.module h3{
+margin-top:20px;
+margin-bottom:10px;
+color:#00c8ff;
+}
+
+.module button{
+margin-bottom:20px;
+}
+
+.chart-section{
+padding:20px;
+border:1px solid #173a57;
+border-radius:12px;
+margin-top:20px;
+background:#0d1723;
+}
+
+#converterResult{
+margin-top:15px;
+padding:12px;
+border:1px solid #173a57;
+border-radius:10px;
+background:#0d1723;
+}
+
+select{
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:10px;
+border-radius:8px;
+}
+
+textarea{
+width:100%;
+padding:12px;
+border-radius:10px;
+border:1px solid #173a57;
+background:#0d1723;
+color:white;
+resize:vertical;
+}
+
+#notesStatus{
+margin-top:10px;
+font-weight:bold;
+}
+
+#comparisonResult{
+
+margin-top:20px;
+padding:15px;
+border:1px solid #173a57;
+border-radius:10px;
+
+}
+
+table{
+
+border-collapse:collapse;
+margin-top:10px;
+
+}
+
+th,td{
+
+padding:10px;
+text-align:center;
+
+}
+
+#weatherResult{
+
+margin-top:15px;
+padding:15px;
+border:1px solid #173a57;
+border-radius:10px;
+background:#0d1723;
+
+}
+
+#navResult{
+margin-top:15px;
+padding:15px;
+border:1px solid #173a57;
+border-radius:10px;
+background:#0d1723;
+}
+
+#aiAnswer{
+
+margin-top:15px;
+padding:15px;
+border-radius:10px;
+border:1px solid #173a57;
+background:#0d1723;
+
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+  display: flex;
+  background: #f4f7fb;
+}
+
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #0d1b2a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 12px;
+  margin: 6px 0;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.sidebar a:hover {
+  background: #1b263b;
+}
+
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1,h2,h3 {
+  color: #0d1b2a;
+}
